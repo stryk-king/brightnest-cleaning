@@ -10,7 +10,44 @@
 a{color:inherit;text-decoration:none}.wrap{width:min(1140px,90%);margin:auto}.top{background:var(--ink);color:#e8f2ed;font-size:13px;padding:9px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header{background:#ffffffeb;backdrop-filter:blur(12px);position:sticky;top:0;z-index:10;border-bottom:1px solid #e8ece7}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.5px;font-size:20px}.mark{width:36px;height:36px;background:var(--green);border-radius:12px;color:white;display:grid;place-items:center;font-size:20px}.links{display:flex;gap:27px;font-size:14px;font-weight:650;color:#425650}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:13px 20px;border-radius:999px;font-weight:750;font-size:14px;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#124c40;transform:translateY(-2px)}.btn.light{background:white;color:var(--green)}.hero{padding:76px 0 70px;background:radial-gradient(circle at 85% 15%,#e4f2e8 0,transparent 31%),linear-gradient(120deg,#fbfaf5,#f1f6ef)}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:55px;align-items:center}.eyebrow{color:var(--green);font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:850}.hero h1{font-size:clamp(42px,5.3vw,68px);line-height:1.02;letter-spacing:-3px;margin:18px 0}.hero p{font-size:18px;color:var(--muted);max-width:510px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0}.proof{display:flex;gap:20px;flex-wrap:wrap;color:#536760;font-size:13px;font-weight:650}.visual{min-height:430px;border-radius:30px;position:relative;overflow:hidden;background:linear-gradient(145deg,#bdd9c8,#709e89);box-shadow:0 25px 65px #264b3b25}.visual:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#173a31a8,transparent 60%),url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=85') center/cover}.visual-card{position:absolute;bottom:22px;left:22px;right:22px;background:#fffffff0;padding:18px 20px;border-radius:18px;display:flex;justify-content:space-between;align-items:center;gap:12px}.visual-card strong{font-size:16px}.visual-card span{font-size:12px;color:var(--muted)}
 section{padding:78px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-1.7px;margin:10px 0}.section-head p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid #e8eee8;border-radius:22px;padding:27px;box-shadow:0 10px 30px #173a3108}.icon{width:46px;height:46px;background:var(--mint);border-radius:14px;display:grid;place-items:center;font-size:22px}.card h3{margin:17px 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}.split{background:#edf4ed}.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.photo{height:390px;border-radius:26px;background:url('https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1200&q=85') center/cover}.split h2{font-size:clamp(32px,4vw,46px);line-height:1.08;letter-spacing:-1.5px}.checks{padding:0;list-style:none;color:#4e625b}.checks li{margin:12px 0}.checks li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}.quote{background:var(--ink);color:white}.quote .section-head p{color:#c0d0c9}.form{max-width:720px;margin:auto;background:white;color:var(--ink);padding:28px;border-radius:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.form input,.form select,.form textarea{width:100%;border:1px solid #dce5df;border-radius:12px;padding:14px;font:inherit;background:#fbfcfa}.form textarea{grid-column:1/-1;min-height:110px;resize:vertical}.form button{grid-column:1/-1}.form-note{grid-column:1/-1;color:#687b73;font-size:12px;margin:0}.area{text-align:center;color:var(--muted);font-size:14px;margin-top:26px}footer{padding:28px 0;background:#102722;color:#d9e6df;font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.demo{background:#fff2d7;color:#6d4a0d;text-align:center;padding:7px 12px;font-size:11px;font-weight:750;letter-spacing:.3px}
-@media(max-width:800px){.links{display:none}.hero{padding:52px 0}.hero-grid,.split-grid{grid-template-columns:1fr;gap:30px}.visual{min-height:330px}.cards{grid-template-columns:1fr}.form{grid-template-columns:1fr}.form textarea,.form button,.form-note{grid-column:auto}.split{padding:58px 0}.photo{height:290px}.hero h1{letter-spacing:-2px}}
+@media(max-width:800px){
+  .wrap{width:min(92%,620px)}
+  .top{padding:8px 0;font-size:11px}
+  .top .wrap{justify-content:center;text-align:center}
+  .top .wrap span:last-child{display:none}
+  .nav{height:auto;min-height:68px;gap:10px;padding:10px 0}
+  .brand{font-size:17px;gap:7px;white-space:nowrap;letter-spacing:-.7px}
+  .mark{width:32px;height:32px;border-radius:10px;flex:0 0 32px}
+  .links{display:none}
+  header .nav>.btn{font-size:11px;padding:10px 12px;min-width:0;white-space:nowrap;flex:0 0 auto}
+  .hero{padding:48px 0 42px}
+  .hero-grid,.split-grid{grid-template-columns:1fr;gap:28px}
+  .hero h1{font-size:clamp(42px,11vw,58px);letter-spacing:-2.2px}
+  .hero p{font-size:16px;line-height:1.65}
+  .actions{gap:10px;margin:22px 0}
+  .actions .btn{font-size:13px;padding:12px 16px}
+  .proof{gap:9px 15px;font-size:12px}
+  .visual{min-height:300px;border-radius:22px}
+  .visual-card{left:14px;right:14px;bottom:14px;padding:14px;border-radius:14px}
+  section{padding:58px 0}
+  .section-head{margin-bottom:28px}
+  .section-head h2{font-size:34px;letter-spacing:-1.2px}
+  .cards{grid-template-columns:1fr;gap:13px}
+  .card{padding:22px;border-radius:18px}
+  .split{padding:58px 0}
+  .photo{height:270px;border-radius:20px}
+  .split h2{font-size:36px;letter-spacing:-1.2px}
+  .form{grid-template-columns:1fr;padding:20px;border-radius:18px}
+  .form textarea,.form button,.form-note{grid-column:auto}
+  .form button{width:100%}
+  .quote{padding:58px 0}
+  .hero .actions .btn{max-width:100%}
+}
+@media(max-width:380px){
+  .brand{font-size:15px}
+  header .nav>.btn{font-size:10px;padding:9px 10px}
+  .mark{width:29px;height:29px;flex-basis:29px}
+}
 </style>
 </head>
 <body>
@@ -25,6 +62,6 @@ section{padding:78px 0}.section-head{text-align:center;max-width:650px;margin:0 
 <article class="card"><div class="icon">▤</div><h3>Office Cleaning</h3><p>Comfortable, tidy workspaces that are ready for your team and your customers.</p></article>
 </div></div></section>
 <section class="split" id="about"><div class="wrap split-grid"><div class="photo" role="img" aria-label="Bright, tidy home interior"></div><div><div class="eyebrow">The BrightNest difference</div><h2>Good cleaning is personal.</h2><p style="color:var(--muted)">Your space has its own rhythm. We start by understanding what matters to you, then build a straightforward plan around it.</p><ul class="checks"><li>Clear communication from the first message</li><li>Scheduling that works around your day</li><li>Careful attention to the details</li><li>Simple, no-pressure estimates</li></ul><a class="btn" href="#contact">Let's talk about your space</a></div></div></section>
-<section class="quote" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#a8d9c3">Your next step</div><h2>Tell us what needs a refresh.</h2><p>Share a few details and we'll follow up to discuss your cleaning needs.</p></div><form class="form" onsubmit="event.preventDefault();alert('Demo form only — connect this form to the business email or form service before launch.');"><input aria-label="Your name" placeholder="Your name" required><input type="email" aria-label="Email address" placeholder="Email address" required><select aria-label="Service interested in"><option>Which service do you need?</option><option>Residential cleaning</option><option>Deep cleaning</option><option>Office cleaning</option></select><input aria-label="ZIP code" placeholder="ZIP code"><textarea aria-label="Project details" placeholder="Tell us a little about your space..."></textarea><button class="btn" type="submit">Request my estimate →</button><p class="form-note">Demo interaction only. Connect a form backend before using this website for a real business.</p></form><p class="area">Serving [Your City] and nearby communities · Replace with the business's actual service area.</p></div></section>
+<section class="quote" id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow" style="color:#a8d9c3">Your next step</div><h2>Tell us what needs a refresh.</h2><p>Share a few details and we'll follow up to discuss your cleaning needs.</p></div><form class="form" onsubmit="event.preventDefault();alert('Demo form only — connect this form to the business email or form service before launch.');"><input aria-label="Your name" placeholder="Your name" required><input type="email" aria-label="Email address" placeholder="Email address" required><select aria-label="Service interested in"><option>Which service do you need?</option><option>Residential cleaning</option><option>Deep cleaning</option><option>Office cleaning</option></select><input aria-label="ZIP code" placeholder="ZIP code"><textarea aria-label="Project details" placeholder="Tell us a little about your space..."></textarea><button class="btn" type="submit">Request my estimate →</button><p class="form-note">Demo interaction only. Connect a form backend before using this website for a real business.</p></form><p class="area">Service area and local details are customized for each business.</p></div></section>
 </main><footer><div class="wrap foot"><span>© 2026 BrightNest Cleaning Co. — Portfolio concept.</span><span>Thoughtful spaces. Easier days.</span></div></footer>
 </body></html>
